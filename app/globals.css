@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --forest:       #1b4332;
+  --forest-mid:   #2d6a4f;
+  --forest-light: #40916c;
+  --cream:        #faf8f3;
+  --cream-dark:   #f0ebe1;
+  --gold:         #c9a84c;
+  --gold-light:   #e2c47a;
+  --gold-dark:    #9a7a2e;
+  --charcoal:     #1a1a1a;
+}
+
+@theme inline {
+  --color-forest:       var(--forest);
+  --color-forest-mid:   var(--forest-mid);
+  --color-forest-light: var(--forest-light);
+  --color-cream:        var(--cream);
+  --color-cream-dark:   var(--cream-dark);
+  --color-gold:         var(--gold);
+  --color-gold-light:   var(--gold-light);
+  --color-gold-dark:    var(--gold-dark);
+  --color-charcoal:     var(--charcoal);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cream);
+  color: var(--charcoal);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-playfair { font-family: 'Playfair Display', serif; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--cream-dark); }
+::-webkit-scrollbar-thumb { background: var(--forest); border-radius: 4px; }
+
+/* Gold divider */
+.gold-bar {
+  display: block;
+  width: 56px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 0 auto;
+}
+.gold-bar-left {
+  display: block;
+  width: 56px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
